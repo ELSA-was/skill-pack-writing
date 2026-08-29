@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商业文案写作专家 · 技能展示</title><style>
+:root{
+  --pink:#FF4D8D; --pink-soft:#FFE1EC;
+  --orange:#FF8A3D; --orange-soft:#FFE8D6;
+  --yellow:#FFC93C; --yellow-soft:#FFF3CC;
+  --lime:#7ED957; --lime-soft:#E4F8DA;
+  --cyan:#31C6D4; --cyan-soft:#D9F6F8;
+  --purple:#A55EEA; --purple-soft:#F0E4FC;
+  --ink:#3A2D3F; --ink-soft:#6B5D72; --bg:#FFF9F0;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.7;overflow-x:hidden}
+.hidden{display:none!important}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,249,240,.94);backdrop-filter:blur(8px);
+  border-bottom:2px dashed var(--yellow)}
+.topbar-inner{max-width:1000px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;
+  justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:16px;background:linear-gradient(90deg,var(--pink),var(--orange),var(--purple));
+  -webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.topbar nav{display:flex;gap:7px;flex-wrap:wrap}
+.topbar nav a{text-decoration:none;font-size:12.5px;font-weight:700;color:var(--ink);background:#fff;
+  border:2px solid var(--ink);border-radius:999px;padding:4px 11px;box-shadow:2px 2px 0 var(--ink)}
+.topbar nav a:hover{transform:translate(-1px,-1px)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px 70px}
+.hero{text-align:center;padding:48px 0 24px}
+.hero .sticker{font-size:50px}
+.hero h1{font-size:clamp(28px,5.5vw,44px);font-weight:900;margin:12px 0 6px}
+.hero p{color:var(--ink-soft);font-size:15.5px;max-width:620px;margin:0 auto}
+.chips{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-top:16px}
+.chip{background:#fff;border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-weight:700;font-size:12.5px;box-shadow:3px 3px 0 var(--ink)}
+.section{margin-top:46px}
+.section h2{font-size:24px;font-weight:900;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.card{display:block;text-decoration:none;color:var(--ink);background:#fff;border:3px solid var(--ink);
+  border-radius:18px;padding:18px 20px;box-shadow:6px 6px 0 var(--ink);margin-bottom:16px;transition:transform .12s,box-shadow .12s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.card-cat{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--purple);
+  border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.card-t{font-size:19px;font-weight:900;margin-bottom:4px}
+.card-d{color:var(--ink-soft);font-size:14px;margin-bottom:8px}
+.card-go{font-weight:800;color:var(--pink)}
+.bullets{list-style:none;display:grid;gap:10px}
+.bullets li{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 14px;box-shadow:4px 4px 0 var(--ink);font-size:15px}
+.trybox{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:18px;box-shadow:6px 6px 0 var(--ink)}
+.trybox input{width:100%;padding:12px 14px;font-size:15px;border:2.5px solid var(--ink);border-radius:12px;outline:none;font-family:inherit}
+.trybox button{margin-top:12px;cursor:pointer;border:2.5px solid var(--ink);border-radius:999px;padding:10px 18px;
+  font-size:14px;font-weight:900;background:linear-gradient(90deg,var(--pink),var(--orange));color:#fff;box-shadow:4px 4px 0 var(--ink);font-family:inherit}
+.trybox button:hover{transform:translate(-1px,-1px)}
+#tryOut{margin-top:14px}
+.prompt{background:var(--yellow-soft);border:2px dashed var(--orange);border-radius:12px;padding:12px 14px;margin-top:10px;font-size:14.5px}
+.prompt b{color:var(--orange)}
+.copybtn{margin-left:8px;cursor:pointer;border:2px solid var(--ink);border-radius:8px;padding:2px 9px;font-size:12px;font-weight:800;background:#fff}
+.footer{margin-top:40px;text-align:center;color:var(--ink-soft);font-size:13px}
+.searchbar{display:flex;gap:10px;margin:18px auto;max-width:640px}
+.searchbar input{flex:1;padding:13px 16px;font-size:16px;border:3px solid var(--ink);border-radius:14px;outline:none;font-family:inherit;box-shadow:4px 4px 0 var(--ink)}
+.searchbar input:focus{border-color:var(--pink)}
+.search-count{text-align:center;color:var(--ink-soft);font-size:13.5px;margin-bottom:10px}
+
+#gate{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#FFD3E8 0%,#FFE8D6 40%,#FFF3CC 70%,#D9F6F8 100%);padding:20px}
+.gate-card{background:#fff;border:3px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--ink);
+  padding:34px 28px;max-width:400px;width:100%;text-align:center}
+.gate-card .lock{font-size:46px}
+.gate-card h1{font-size:22px;font-weight:900;margin:10px 0 4px}
+.gate-card p{color:var(--ink-soft);font-size:13.5px;margin-bottom:18px}
+.gate-card input{width:100%;padding:12px 14px;font-size:16px;border:2.5px solid var(--ink);
+  border-radius:14px;outline:none;font-family:inherit;box-shadow:3px 3px 0 var(--ink)}
+.gate-card input:focus{border-color:var(--pink)}
+.gate-card button{margin-top:14px;width:100%;cursor:pointer;border:2.5px solid var(--ink);border-radius:999px;
+  padding:11px;font-size:15px;font-weight:900;background:linear-gradient(90deg,var(--pink),var(--orange));
+  color:#fff;box-shadow:4px 4px 0 var(--ink);font-family:inherit}
+.gate-error{color:#E84393;font-size:13px;font-weight:700;margin-top:10px;min-height:18px}
+.shake{animation:shake .4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+</style></head><body>
+
+<div id="gate">
+  <div class="gate-card">
+    <div class="lock">🔒</div>
+    <h1>专属产品 · 请输入访问口令</h1>
+    <p>本页为付费交付物，向卖家索取口令后输入即可查看</p>
+    <input id="pwInput" type="password" placeholder="输入口令" autocomplete="off">
+    <button onclick="doVerify()">解锁查看</button>
+    <div class="gate-error" id="gwErr"></div>
+  </div>
+</div>
+<script>
+var GATE_SALT="027dd37a88392fec6d702fdc";var GATE_HASH="035f82ffca6349d19f0fbc5fc37fc17816b7fa16a1597013d6726fe42725133c";var GATE_KEY="pp_gate";
+async function sha256hex(s){var b=new TextEncoder().encode(s);var d=await crypto.subtle.digest("SHA-256",b);return Array.from(new Uint8Array(d)).map(function(x){return x.toString(16).padStart(2,"0");}).join("");}
+async function verify(input){try{return await sha256hex(GATE_SALT+input)===GATE_HASH;}catch(e){return false;}}
+async function doVerify(){
+  var v=document.getElementById('pwInput').value;
+  if(await verify(v)){ sessionStorage.setItem('pp_gate','1'); document.getElementById('gate').classList.add('hidden'); }
+  else{ var e=document.getElementById('gwErr'); e.textContent='口令不正确，请向卖家确认'; document.getElementById('gate').classList.add('shake'); setTimeout(function(){document.getElementById('gate').classList.remove('shake');},400); }
+}
+window.addEventListener('keydown',function(e){ if(e.key==='Enter'&&!document.getElementById('gate').classList.contains('hidden')) doVerify(); });
+if(sessionStorage.getItem('pp_gate')==='1'){ document.getElementById('gate').classList.add('hidden'); }
+</script>
+
+<div class="topbar"><div class="topbar-inner"><div class="logo">AI 技能产品包</div><nav><a href="index.html">全部分类</a><a href="index.html">✍️ 写作排版 首页</a></nav></div></div>
+<div class="wrap">
+<div class="hero">
+  <div class="sticker">✍️</div>
+  <h1>商业文案写作专家</h1>
+  <p>✍️ 写作排版 · 商业文案写作专家</p>
+</div>
+<div class="section"><h2>✨ 它能帮你搞定什么</h2><ul class="bullets"><li>精通品牌文案、营销邮件、产品描述、广告策划、社交媒体内容</li>
+<li>基于 AIDA 模型和广告法合规要求，提供高转化率的文案创作与诊断</li>
+<li>「写文案」「营销文案」「品牌Slogan」「广告语」「产品描述」「推广文案」「文案优化」触发</li></ul></div>
+<div class="section"><h2>👀 真实使用场景（照着说）</h2><ul class="bullets"><li>想做「写文案」？直接开口，它替你专业搞定，成品到手。</li>
+<li>想做「营销文案」？直接开口，它替你专业搞定，成品到手。</li>
+<li>「帮我写一份季度工作汇报，要专业有结构」→ 直接产出排版好的文档。</li>
+<li>「把这篇稿子去去 AI 味」→ 文本人性化，读起来像人写的。</li></ul></div>
+<div class="section"><h2>🎯 直接抄的示例指令</h2><div class="prompt">对 AI 说：<b>写文案</b><span class="copybtn" onclick="copyText(this,"\u5199\u6587\u6848")">复制</span></div>
+<div class="prompt">对 AI 说：<b>营销文案</b><span class="copybtn" onclick="copyText(this,"\u8425\u9500\u6587\u6848")">复制</span></div>
+<div class="prompt">对 AI 说：<b>品牌Slogan</b><span class="copybtn" onclick="copyText(this,"\u54c1\u724cSlogan")">复制</span></div>
+<div class="prompt">对 AI 说：<b>广告语</b><span class="copybtn" onclick="copyText(this,"\u5e7f\u544a\u8bed")">复制</span></div>
+<div class="prompt">对 AI 说：<b>产品描述</b><span class="copybtn" onclick="copyText(this,"\u4ea7\u54c1\u63cf\u8ff0")">复制</span></div>
+<div class="prompt">对 AI 说：<b>推广文案</b><span class="copybtn" onclick="copyText(this,"\u63a8\u5e7f\u6587\u6848")">复制</span></div>
+</div>
+<div class="section"><h2>🧪 试试看（输入你的需求）</h2>
+  <div class="trybox">
+    <input id="tryIn" placeholder="比如：我要写论文改论文、要做月度汇报PPT…">
+    <button onclick="tryMatch()">智能匹配相关技能/指令</button>
+    <div id="tryOut"></div>
+  </div>
+</div>
+<div class="section"><h2>🚀 怎么开始</h2>
+  <ul class="bullets">
+    <li>在 WorkBuddy 里加载这个技能（或集成进你自己的 AI 助手）。</li>
+    <li>用大白话告诉它你想做什么，比如上面的示例指令。</li>
+    <li>坐等成品，拿去用 / 交 / 发。</li>
+  </ul>
+</div>
+<div class="footer">📁 技能源码：<code>skills-library/workbuddy-builtin/tencent-docx/0.3.0/experts/business-copy-expert</code><br>想拿完整技能库 + 改造方案？私信我 💬</div>
+</div>
+<script>
+var PROMPTS=["写文案", "营销文案", "品牌Slogan", "广告语", "产品描述", "推广文案"];
+var CAPS=["精通品牌文案、营销邮件、产品描述、广告策划、社交媒体内容", "基于 AIDA 模型和广告法合规要求，提供高转化率的文案创作与诊断", "「写文案」「营销文案」「品牌Slogan」「广告语」「产品描述」「推广文案」「文案优化」触发"];
+var SCN=["想做「写文案」？直接开口，它替你专业搞定，成品到手。", "想做「营销文案」？直接开口，它替你专业搞定，成品到手。", "「帮我写一份季度工作汇报，要专业有结构」→ 直接产出排版好的文档。", "「把这篇稿子去去 AI 味」→ 文本人性化，读起来像人写的。"];
+function score(q,k){q=q.trim().toLowerCase();if(!q)return 0;var s=0;if(k.toLowerCase().indexOf(q)>=0)s+=100;for(var i=0;i<q.length;i++){var ch=q[i];if(ch.trim()&&k.indexOf(ch)>=0)s+=2;if(i<q.length-1){var bg=q.substr(i,2);if(k.indexOf(bg)>=0)s+=5;}}return s;}
+function best(q,arr){var b=null,bs=0;for(var i=0;i<arr.length;i++){var sc=score(q,arr[i]);if(sc>bs){bs=sc;b=arr[i];}}return bs>0?b:null;}
+function tryMatch(){var q=document.getElementById('tryIn').value;var out=document.getElementById('tryOut');var p=best(q,PROMPTS);if(!p){p=best(q,CAPS);}if(!p){p=best(q,SCN);}if(!p){out.innerHTML='<div class=search-count>没匹配到 😶 试试更具体的说法，或回首页搜全部分类。</div>';return;}out.innerHTML='<div class=prompt>最相关的指令 👉 <b>'+p+'</b><span class=copybtn onclick=copyText(this,'+JSON.stringify(p)+')>复制</span></div>';}
+function copyText(el,t){navigator.clipboard&&navigator.clipboard.writeText(t);var o=el.textContent;el.textContent='已复制✓';setTimeout(function(){el.textContent=o;},1200);}
+</script>
+</body></html>
